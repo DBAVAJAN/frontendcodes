@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <style>
+       
+        .navbar{
+            display: flex;
+                align-items: center;
+                margin: 10px;
+                gap: 10px;
+            }
+            .navItem{
+              height: 30px;
+              width: 100px;
+              background-color: pink;
+              color:black;
+              font-size: 20px;
+                
+            }
+        @media(max-width: 86px){
+            .navbar{
+                flex-direction: column;
+                align-items: center;
+            }
+            .navItem{
+                width:100%;
+                align-items: center;
+                gap: 20px;
+            }
+        }
+         @media(max-width: 480px){
+            .navbar{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                background-color: pink;
+                cursor: pointer;
+            }
+            .navItem{
+                width:100%;
+                align-items: center;
+                gap: 10px;
+                font-family: sans-serif;
+                margin: 10px;
+                cursor: pointer;
+               
+            }
+        }
+
+    </style>
+    </head>
+    <body>
+      <nav class="navbar">
+    <a href="http://127.0.0.1:50888/practice1.html"class="navItem" target="_blank" >Home</a>
+    <a href="http://127.0.0.1:50888/practice1.html" class="navItem">About</a>
+    <a href="http://127.0.0.1:50888/practice1.html" class="navItem">Services</a>
+    <a href="http://127.0.0.1:50888/practice1.html" class="navItem">Information</a>
+    <a href="http://127.0.0.1:50888/practice1.html" class="navItem">Contact</a>
+      </nav>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,33 @@
+.mypage{
+    color: red;
+    font-family: 'Courier New', Courier, monospac;
+    font-size: larger;
+}
+.mypage1{
+    color: rgb(0, 255, 64);
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+.page3{
+    color: aqua;
+    font-style: normal;
+}
+#title{
+    background-color: blue;
+}
+#para1{
+    background-color: azure;
+}
+#para2{
+    background-color: black;
+}
+#div2{
+    color: darkseagreen;
+}
+#div3{
+    color:color blue;
+}
+#div2 p{
+    color: chocolate;
+    background-color: blueviolet;
+}

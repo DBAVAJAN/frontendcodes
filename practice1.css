@@ -1,0 +1,31 @@
+table {
+    border: 3px solid green;
+    border-radius: 45;
+    
+}
+#para1 {
+background-color: red;
+height: 300px;
+width: 300px;
+text-align: center;
+border-radius: 45;
+}
+#para2 {
+    background-color: yellow;
+    text-align: center;
+    width: 300px;
+    height: 300px
+    
+    
+    
+}
+img {
+    height: 300px;
+    width: 300px;
+    border-radius: 45;
+}
+video {
+    height: 300px;
+    width: 300px;
+    border-radius: 45;
+}

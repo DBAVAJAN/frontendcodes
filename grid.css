@@ -1,0 +1,78 @@
+.container{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr;
+    gap: 10px;
+    background-color: blanchedalmond;
+    height: 100vh;
+   justify-content: flex-start;
+   
+  
+
+}
+
+.box{
+   background-color: chocolate;
+   padding: 30px;
+   font-size: 10px;
+   color: white;
+   margin: 20px;
+   border: 10px solid red;
+   border-radius: 8px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+   transition: transform 0.3s ease;
+}
+
+.box:hover {
+    transform: translateY(-5px);
+}
+
+.box1{
+    grid-row-start: 2;
+    grid-column-end: 4;
+}
+.container2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: blanchedalmond;
+    gap:10px;
+   }
+.gridbox{
+    padding: 30px;
+    margin: 30px;
+    border: 20px solid lightblue;
+    background-color: pink;
+    font-family: sans-serif;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.gridbox:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.gridbox button {
+    cursor: pointer;
+    border: 2px solid greenyellow;
+    background-color: lightyellow;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.gridbox button:hover {
+    background-color: greenyellow;
+    transform: translateY(-2px);
+}
+.boxshadow {
+    height: 300px;
+    width: 400px;
+    background-color: pink;
+    border: 10px solid red;
+    text-align: center;
+    margin: 500px;
+    box-shadow: 0 0 100000000000000000000000px black;
+    padding:20px;
+}
+
